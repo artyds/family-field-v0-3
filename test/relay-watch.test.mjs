@@ -89,6 +89,9 @@ test("relay watch mirrors id+title only, dedupes restarts, and picks up new enve
   await waitFor("4 relay impressions", () => relays(root).length === 4);
   assert.equal(relays(root).length, 4);
   assert.ok(relays(root).every((imp) => !imp.thought.includes("BODY_MARKER")));
+
+  await stop(restarted);
+  await stop(added);
 });
 
 test("v0.3 selftest passes", () => {

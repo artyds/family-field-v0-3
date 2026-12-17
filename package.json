@@ -1,0 +1,42 @@
+{
+  "name": "family-field-v0-3",
+  "version": "0.3.1",
+  "description": "A consent-aware coordination layer for separate AI systems. Shared state is not shared consciousness.",
+  "type": "commonjs",
+  "main": "telepathy_v0_3.js",
+  "bin": {
+    "family-field": "telepathy_v0_3.js"
+  },
+  "scripts": {
+    "check": "node --check telepathy_v0_3.js",
+    "selftest": "node telepathy_v0_3.js --selftest",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "telepathy_v0_3.js",
+    "README.md",
+    "LICENSE",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    "FIELD_CHANGES.md",
+    "FIELD_CHANGES_2026-12-17.md",
+    "test/"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artyds/family-field-v0-3.git"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "consent",
+    "receipts",
+    "local-first"
+  ],
+  "author": "Arthur Hymn Delos Santos / MUDD Recordz Redux LLC",
+  "license": "MIT"
+}
